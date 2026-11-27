@@ -263,19 +263,13 @@ nav a i{font-size:11px;margin-left:4px}
   .news{padding:26px 22px}
 }
 
-/* ============ SERVICES: 5-CARD LAYOUT ============ */
-.svc-grid{grid-template-columns:repeat(6,1fr)}
-.svc-grid .svc{grid-column:span 2}
-.svc-grid .svc:nth-child(4){grid-column:2/4}
-.svc-grid .svc:nth-child(5){grid-column:4/6}
+/* ============ SERVICES: 4-CARD LAYOUT ============ */
+.svc-grid{grid-template-columns:repeat(4,1fr);gap:24px}
 @media(max-width:991px){
   .svc-grid{grid-template-columns:1fr 1fr}
-  .svc-grid .svc,.svc-grid .svc:nth-child(4){grid-column:auto}
-  .svc-grid .svc:nth-child(5){grid-column:1/-1;width:calc(50% - 15px);justify-self:center}
 }
 @media(max-width:600px){
   .svc-grid{grid-template-columns:1fr}
-  .svc-grid .svc:nth-child(5){width:auto}
 }
 
 

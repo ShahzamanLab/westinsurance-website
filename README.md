@@ -1,6 +1,6 @@
 # West Insurance Website
 
-A multi-page, fully responsive, full-width website for **West Insurance**, an **independent insurance agency** operated by **Nexvolt LLC**. The site presents five lines of coverage, lists the insurance brands the agency can help compare, and sends visitors straight to a phone call.
+A multi-page, fully responsive, full-width website for **West Insurance**, an **independent insurance agency** operated by **Nexvolt LLC**. The site presents four lines of coverage, lists the insurance brands the agency can help compare, and sends visitors straight to a phone call.
 
 ![Home page hero](screenshots/home-hero.png)
 
@@ -43,7 +43,6 @@ A multi-page, fully responsive, full-width website for **West Insurance**, an **
 |---|---|
 | Auto insurance | Coverage for the vehicles you drive every day. |
 | Home insurance | Protection for your house and what’s inside it. |
-| Life insurance | Financial support for the people who depend on you. |
 | Renters insurance | Cover your belongings and liability while you rent. |
 | Business insurance | Coverage options for owners and their operations. |
 
@@ -60,7 +59,7 @@ These are shown as **plain text names** (no logos), always together with a note 
 - **7 pages:** Home, Services, About Us, Contact Us, Privacy Policy, Terms & Conditions, Refund & Return Policy
 - **Click-to-call everywhere:** the header **CALL NOW** button, service cards, hero, call-to-action buttons and the mobile menu all dial the agency directly
 - **Click-to-email** links in the top bar, contact page and footer
-- **Services section** with the five coverage types
+- **Services section** with the four coverage types
 - **Brands section** (shown on the Home and Services pages) with the independence note
 - **Footer disclaimer on every page** stating the agency is independent and not affiliated with any carrier or brand named
 - **Full-width layout** that uses the whole screen on desktop
@@ -106,13 +105,13 @@ The Home page is the main landing page. Sections from top to bottom:
 | 2 | **Header / navigation** | Logo, menu (Home, About Us, Services dropdown, Contact Us) and the **CALL NOW** button. The header becomes dark and sticky when you scroll |
 | 3 | **Hero** | “Your independent insurance agency” and the headline “Coverage that fits your life”, an **Our Services** button and a clickable phone number |
 | 4 | **Feature cards** | Independent Advice · Multiple Carriers · Personalized Coverage · Support When It Counts |
-| 5 | **About** | Introduction to the agency, “5 lines of coverage” badge, Licensed Agents and Client-First Service highlights, Contact Us button |
-| 6 | **Services + Brands** | The five service cards (each with a **Call for a quote** link), then the **Brands We Help You Compare** grid with the independence note, then a call button |
+| 5 | **About** | Introduction to the agency, “4 lines of coverage” badge, Licensed Agents and Client-First Service highlights, Contact Us button |
+| 6 | **Services + Brands** | The four service cards (each with a **Call for a quote** link), then the **Brands We Help You Compare** grid with the independence note, then a call button |
 | 7 | **Call to action** | “One independent agency. Many coverage options.” with a **Talk to an agent** call button and a review-rating line |
 | 8 | **Call box** | “Ready to review your coverage? Call us today.” with the phone number |
 | 9 | **How it works** | 1. Talk to an agent → 2. Compare your options → 3. Get covered |
 | 10 | **Free quote form** | Name, phone and email fields |
-| 11 | **Stats bar** | Animated counters (5 lines of coverage, 10+ carrier options, 100% independent advice, 1 agency / one call) |
+| 11 | **Stats bar** | Animated counters (4 lines of coverage, 10+ carrier options, 100% independent advice, 1 agency / one call) |
 | 12 | **Testimonials** | Two client review cards |
 | 13 | **Insurance tips** | Two article cards and an **Ask an agent** call button |
 | 14 | **Footer** | Newsletter signup, services, contact info, useful links, **independence disclaimer**, copyright |
@@ -125,7 +124,7 @@ The Home page is the main landing page. Sections from top to bottom:
 
 ![Services and brands](screenshots/home-services-brands.png)
 
-The five services are laid out as three cards on the first row and two centered cards on the second row. On tablets they become a 2-column grid, and on phones a single column.
+The four services are laid out as one row of four cards on desktop. On tablets they become a 2-column grid, and on phones a single column.
 
 ---
 
@@ -134,11 +133,10 @@ The five services are laid out as three cards on the first row and two centered 
 ![Services page](screenshots/services.png)
 
 - Page banner with breadcrumb (Home / Services)
-- **One full row per service**, alternating image left and right. Each row has an anchor id, so menu links jump straight to it: `#auto`, `#home`, `#life`, `#renters`, `#business`
+- **One full row per service**, alternating image left and right. Each row has an anchor id, so menu links jump straight to it: `#auto`, `#home`, `#renters`, `#business`
 - Each row lists typical coverage areas and has a **Call for a quote** button:
   - **Auto:** liability, collision and comprehensive, uninsured / underinsured motorist, medical payments and roadside options
   - **Home:** dwelling protection, personal property, personal liability, additional living expenses
-  - **Life:** term options, permanent options, family income needs, final expenses and debts
   - **Renters:** personal property, personal liability, additional living expenses, valuable items
   - **Business:** general liability, commercial property, commercial auto, workers’ compensation and business owner’s policies
 - A note that coverages and limits vary by carrier and state
@@ -152,7 +150,7 @@ The five services are laid out as three cards on the first row and two centered 
 
 - Page banner with breadcrumb
 - Story of the agency: independent, not tied to one insurance company, compares carriers on the client’s behalf
-- Images, the “5 lines of coverage” badge, and the *Independent Advice* and *Client-First Service* highlights
+- Images, the “4 lines of coverage” badge, and the *Independent Advice* and *Client-First Service* highlights
 - A call button with the phone number
 - The **How it works** 3-step process
 
@@ -163,7 +161,7 @@ The five services are laid out as three cards on the first row and two centered 
 ![Contact Us page](screenshots/contact.png)
 
 - Three contact cards: **Call** (+1 (888) 920-0743), **Email** (contact@westinsurance.group), **Operated by** Nexvolt LLC. The phone and email cards are clickable
-- **Request a Free Quote** form with name, phone, email, type of insurance (Auto, Home, Life, Renters, Business) and a message box
+- **Request a Free Quote** form with name, phone, email, type of insurance (Auto, Home, Renters, Business) and a message box
 - Currently the form shows a “thank you” message only. See [the checklist](#12-before-you-go-live-checklist) to connect it to a real email or form service
 
 ---
@@ -220,7 +218,7 @@ All animations use pure CSS plus a small amount of JavaScript in `assets/main.js
 | Fade-up entrance on load | Hero text, page banners |
 | Slide-down | Sticky header when you scroll |
 | Scroll reveal, one item after another | Cards, sections, brand boxes, steps, footer |
-| Floating | “5 lines of coverage” badge |
+| Floating | “4 lines of coverage” badge |
 | Pulse ring | CALL NOW button, hero phone icon |
 | Counting numbers | Stats bar |
 | Scroll progress bar | Thin yellow line at the top of the screen |
@@ -308,7 +306,7 @@ The site is static, so it works on any static host or ordinary web hosting:
 | **Phone number** | Search all `.html` files for `+18889200743` and `+1 (888) 920-0743` and replace both |
 | **Email** | Search for `contact@westinsurance.group` and replace |
 | **Colors** | Edit the variables under `:root` at the top of `assets/style.css` |
-| **Services text** | Edit the five `<article class="svc">` cards in `index.html` and the five `.svc-row` blocks in `services.html` |
+| **Services text** | Edit the four `<article class="svc">` cards in `index.html` and the four `.svc-row` blocks in `services.html` |
 | **Brands list** | Edit the `<div class="brand">` items in `index.html` and `services.html` |
 | **Footer disclaimer** | Edit the `<div class="disclaimer">` block (it is repeated on every page) |
 | **Turn off animations** | Delete the *POLISH* section at the bottom of `assets/style.css` and the “Polish” block at the bottom of `assets/main.js` |
